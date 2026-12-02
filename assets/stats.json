@@ -1,14 +1,14 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-01T11:35:48.376Z",
+  "updatedAt": "2026-12-02T09:27:55.821Z",
   "metrics": {
     "gaming": {
       "youtube": {
-        "value": 94600,
-        "display": "94.6K",
+        "value": 94700,
+        "display": "94.7K",
         "source": "YouTube public channel metadata",
         "unit": "subscribers",
-        "checkedAt": "2026-12-01T11:35:48.376Z",
+        "checkedAt": "2026-12-02T09:27:55.821Z",
         "status": "live"
       },
       "tiktok": {
@@ -16,36 +16,36 @@
         "display": "54K",
         "source": "TikTok public profile",
         "unit": "followers",
-        "checkedAt": "2026-12-01T11:35:48.376Z",
+        "checkedAt": "2026-12-02T09:27:55.821Z",
         "status": "live"
       },
       "facebook": {
         "value": null,
         "display": null,
         "unit": "followers",
-        "checkedAt": "2026-12-01T11:35:48.376Z",
+        "checkedAt": "2026-12-02T09:27:55.821Z",
         "status": "unavailable"
       },
       "twitch": {
-        "value": 23038,
+        "value": 23036,
         "display": "23K",
         "source": "Twitch public GraphQL",
         "unit": "followers",
-        "checkedAt": "2026-12-01T11:35:48.376Z",
+        "checkedAt": "2026-12-02T09:27:55.821Z",
         "status": "live"
       },
       "snapchat": {
         "value": null,
         "display": null,
         "unit": "followers",
-        "checkedAt": "2026-12-01T11:35:48.376Z",
+        "checkedAt": "2026-12-02T09:27:55.821Z",
         "status": "unavailable"
       },
       "instagram": {
         "value": null,
         "display": null,
         "unit": "followers",
-        "checkedAt": "2026-12-01T11:35:48.376Z",
+        "checkedAt": "2026-12-02T09:27:55.821Z",
         "status": "unavailable"
       }
     },
@@ -54,7 +54,7 @@
         "value": null,
         "display": null,
         "unit": "subscribers",
-        "checkedAt": "2026-12-01T11:35:48.376Z",
+        "checkedAt": "2026-12-02T09:27:55.821Z",
         "status": "unavailable"
       },
       "tiktok": {
@@ -62,35 +62,35 @@
         "display": "80",
         "source": "TikTok public profile",
         "unit": "followers",
-        "checkedAt": "2026-12-01T11:35:48.376Z",
+        "checkedAt": "2026-12-02T09:27:55.821Z",
         "status": "live"
       },
       "instagram": {
         "value": null,
         "display": null,
         "unit": "followers",
-        "checkedAt": "2026-12-01T11:35:48.376Z",
+        "checkedAt": "2026-12-02T09:27:55.821Z",
         "status": "unavailable"
       },
       "facebook": {
         "value": null,
         "display": null,
         "unit": "followers",
-        "checkedAt": "2026-12-01T11:35:48.376Z",
+        "checkedAt": "2026-12-02T09:27:55.821Z",
         "status": "unavailable"
       },
       "snapchat": {
         "value": null,
         "display": null,
         "unit": "followers",
-        "checkedAt": "2026-12-01T11:35:48.376Z",
+        "checkedAt": "2026-12-02T09:27:55.821Z",
         "status": "unavailable"
       },
       "twitter": {
         "value": null,
         "display": null,
         "unit": "followers",
-        "checkedAt": "2026-12-01T11:35:48.376Z",
+        "checkedAt": "2026-12-02T09:27:55.821Z",
         "status": "unavailable"
       }
     }
