@@ -43,12 +43,24 @@
  ],
  "shorts": [
   {
+   "id": "1HDpWuQDJQM",
+   "title": "we hit 12k on Roblox 🥺🤌🏻",
+   "published": "2026-12-09",
+   "date": "9 Dec 2026",
+   "views": 943,
+   "viewsDisplay": "943",
+   "type": "short",
+   "url": "https://www.youtube.com/shorts/1HDpWuQDJQM",
+   "thumb": "assets/thumbs/1HDpWuQDJQM.jpg",
+   "summary": null
+  },
+  {
    "id": "K8bqzV2P5zA",
    "title": "I taught my viewer how to trickshot on arena",
    "published": "2026-12-08",
    "date": "8 Dec 2026",
-   "views": 2526,
-   "viewsDisplay": "2.5K",
+   "views": 5732,
+   "viewsDisplay": "5.7K",
    "type": "short",
    "url": "https://www.youtube.com/shorts/K8bqzV2P5zA",
    "thumb": "assets/thumbs/K8bqzV2P5zA.jpg",
@@ -59,7 +71,7 @@
    "title": "pov your one bros ping be like",
    "published": "2026-12-05",
    "date": "5 Dec 2026",
-   "views": 5857,
+   "views": 5898,
    "viewsDisplay": "5.9K",
    "type": "short",
    "url": "https://www.youtube.com/shorts/kZ3OfNcY8A8",
@@ -71,23 +83,11 @@
    "title": "Spotify wrapped but you are a Roblox creator 😭",
    "published": "2026-12-03",
    "date": "3 Dec 2026",
-   "views": 1228,
+   "views": 1250,
    "viewsDisplay": "1.2K",
    "type": "short",
    "url": "https://www.youtube.com/shorts/rXpISJsy0To",
    "thumb": "assets/thumbs/rXpISJsy0To.jpg",
-   "summary": null
-  },
-  {
-   "id": "9Lcez09Q2dI",
-   "title": "pov you just bought a soundboard",
-   "published": "2026-12-02",
-   "date": "2 Dec 2026",
-   "views": 3293,
-   "viewsDisplay": "3.3K",
-   "type": "short",
-   "url": "https://www.youtube.com/shorts/9Lcez09Q2dI",
-   "thumb": "assets/thumbs/9Lcez09Q2dI.jpg",
    "summary": null
   }
  ],
@@ -102,5 +102,5 @@
   "fdWHg6-6sTQ": "Its halloween and im dressed as jason. so im going knife only with the machete knife skin in roblox rivals.",
   "W9FUXnaazSA": "The rivals season 4 trailer just dropped and it might change the game a lot, arena might change and nosniy is hinting towards a brandnew movement update."
  },
- "updatedAt": "2026-12-08T18:17:27Z"
+ "updatedAt": "2026-12-09T05:40:27Z"
 }
