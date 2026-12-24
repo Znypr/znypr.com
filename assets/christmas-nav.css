@@ -1,0 +1,18 @@
+/* The Christmas tab: always first in the navigation, red with a snow edge so it stands out. Same build as the Halloween tab had.
+   After the event: remove this file, its <link>, and the nav-xm / fb-xm links. */
+.nav .nav-links a.nav-xm{position:relative;flex:none;display:inline-flex;align-items:center;gap:8px;margin-right:8px;padding:9px 16px 9px 11px;border-radius:12px;overflow:hidden;
+  color:#fff;font-weight:900;letter-spacing:.14em;
+  background:linear-gradient(135deg,#d3202f,#b81526 55%,#8f0f1e);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.5),0 0 16px rgba(214,36,46,.5),0 6px 18px rgba(120,10,24,.3);
+  animation:xm-glow 2.8s ease-in-out infinite}
+.nav .nav-links a.nav-xm:hover{color:#fff;background:linear-gradient(135deg,#dc2938,#c21a2b 55%,#a01424)}
+.nav .nav-links a.nav-xm[aria-current="page"]{box-shadow:inset 0 0 0 2px #fff,0 0 22px rgba(214,36,46,.7)}
+.nav-xm img{flex:none;width:24px;height:24px;object-fit:contain;filter:drop-shadow(0 2px 2px rgba(0,0,0,.35));animation:xm-swing 2.6s ease-in-out infinite;transform-origin:50% 8%}
+.nav .nav-links a.nav-xm:after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:36%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-18deg);animation:xm-sheen 4.6s ease-in-out infinite;pointer-events:none}
+@keyframes xm-glow{0%,100%{box-shadow:inset 0 0 0 1px rgba(255,255,255,.45),0 0 12px rgba(214,36,46,.4),0 6px 18px rgba(120,10,24,.25)}50%{box-shadow:inset 0 0 0 1px rgba(255,255,255,.75),0 0 24px rgba(235,60,72,.75),0 6px 22px rgba(120,10,24,.4)}}
+@keyframes xm-swing{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}
+@keyframes xm-sheen{0%,55%{left:-60%}100%{left:130%}}
+.fb-nav a.fb-xm{background:linear-gradient(135deg,#d3202f,#a01424);color:#fff;font-weight:900;border-color:rgba(255,255,255,.5)}
+@media(max-width:900px){.nav #nav-links a.nav-xm{margin:0 0 6px;justify-content:center;padding:14px}}   /* the fold-out menu; the event pages keep their one-line menu */
+@media(prefers-reduced-motion:reduce){.nav .nav-links a.nav-xm,.nav-xm img,.nav .nav-links a.nav-xm:after{animation:none!important}}
+.nav .nav-links:not(#nav-links){align-items:center}   /* event pages: the other links sit in line with the taller tab */
